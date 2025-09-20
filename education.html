@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#9333ea" />
+  <meta name="description" content="Education background of Sweta Kaushik - MBA Marketing Student" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sweta Kaushik — Education" />
+  <meta property="og:description" content="MBA Marketing Student with Bachelor's in Computer Applications" />
+  <meta property="og:image" content="assets/cover.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <title>Sweta Kaushik — Education</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['ui-sans-serif','system-ui','-apple-system','Segoe UI','Roboto','Inter','Noto Sans','Ubuntu','Cantarell','Helvetica Neue','Arial','sans-serif'] },
+          colors: { brand: { 50:'#faf5ff',100:'#f3e8ff',200:'#e9d5ff',300:'#d8b4fe',400:'#c084fc',500:'#a855f7',600:'#9333ea',700:'#7c3aed',800:'#6b21a8',900:'#581c87' } }
+        }
+      }
+    }
+  </script>
+  <style>
+    .bg-animate {
+      background: radial-gradient(1200px 800px at 10% 10%, rgba(168,85,247,0.18), transparent 60%),
+                  radial-gradient(900px 700px at 90% 20%, rgba(192,132,252,0.16), transparent 60%),
+                  radial-gradient(1000px 800px at 50% 120%, rgba(216,180,254,0.14), transparent 60%),
+                  linear-gradient(180deg, #0f172a 0%, #0f172a 100%);
+    }
+    .glass {
+      backdrop-filter: saturate(140%) blur(12px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.04));
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+    .education-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .education-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px -5px rgba(147, 51, 234, 0.15);
+    }
+    .course-pill {
+      transition: all 0.2s ease;
+    }
+    .course-pill:hover {
+      background: rgba(147, 51, 234, 0.2);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="min-h-screen text-slate-100 bg-animate">
+<header class="sticky top-0 z-50">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <nav class="glass mt-4 mb-6 rounded-2xl">
+      <div class="flex items-center justify-between px-4 py-3">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/favicon.svg" alt="Logo" class="h-7 w-7">
+          <span class="font-semibold tracking-tight">Sweta Kaushik</span>
+        </a>
+        <button class="inline-flex items-center justify-center rounded-xl px-3 py-2 ring-1 ring-white/15 hover:bg-white/5 md:hidden" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('hidden')">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <ul id="nav" class="hidden md:flex items-center gap-1">
+          <li><a href="index.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Home</a></li>
+          <li><a href="experience.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Experience</a></li>
+          <li><a href="education.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Education</a></li>
+          <li><a href="/resume.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Resume</a></li>
+          <li><a href="contact.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  <header class="mt-4">
+    <h1 class="text-3xl font-bold tracking-tight">Education</h1>
+    <p class="mt-2 text-slate-300">Academic background in marketing and technology with continuous learning in digital marketing</p>
+  </header>
+
+  <section class="mt-8 grid gap-8">
+    <!-- MBA Education -->
+    <article class="glass rounded-2xl p-6 education-card">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-semibold">MBA (Marketing)</h2>
+          <p class="text-brand-300 font-medium">Haryana School of Business, GJUS&T</p>
+          <p class="text-slate-400 text-sm mt-1">Hisar, Haryana</p>
+        </div>
+        <div class="flex-shrink-0">
+          <span class="inline-flex items-center rounded-full bg-brand-500/15 px-3 py-1 text-sm font-medium text-brand-300">
+            <svg class="mr-1.5 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            2024 – 2026
+          </span>
+        </div>
+      </div>
+      
+      <div class="mt-6">
+        <h3 class="font-medium text-slate-200 mb-3">Marketing Focus Areas</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Digital Marketing Strategy</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Consumer Behavior</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Brand Management</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Market Research</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Social Media Marketing</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">SEO & SEM</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Content Marketing</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Marketing Analytics</span>
+        </div>
+      </div>
+      
+      <div class="mt-6">
+        <h3 class="font-medium text-slate-200 mb-2">Key Projects & Achievements</h3>
+        <ul class="text-sm text-slate-300 space-y-1">
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-brand-400 mr-2 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            Developed comprehensive digital marketing strategies for real-world business cases
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-brand-400 mr-2 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            Conducted market research and competitive analysis for various industry sectors
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-brand-400 mr-2 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            Created and presented marketing campaigns with measurable KPIs and ROI projections
+          </li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- BCA Education -->
+    <article class="glass rounded-2xl p-6 education-card">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-semibold">Bachelor of Computer Applications</h2>
+          <p class="text-brand-300 font-medium">Choudhary Bansi Lal University</p>
+          <p class="text-slate-400 text-sm mt-1">Bhiwani, Haryana</p>
+        </div>
+        <div class="flex-shrink-0">
+          <span class="inline-flex items-center rounded-full bg-brand-500/15 px-3 py-1 text-sm font-medium text-brand-300">
+            <svg class="mr-1.5 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            2021 – 2024
+          </span>
+        </div>
+      </div>
+      
+      <div class="mt-6">
+        <h3 class="font-medium text-slate-200 mb-3">Technical Skills Developed</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Web Development</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Database Management</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Programming Fundamentals</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Software Engineering</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Data Structures</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">Computer Networks</span>
+          <span class="course-pill rounded-lg bg-white/5 px-3 py-1 text-xs text-slate-300 ring-1 ring-white/10">E-Commerce Technologies</span>
+        </div>
+      </div>
+      
+      <div class="mt-6">
+        <h3 class="font-medium text-slate-200 mb-2">Academic Achievements</h3>
+        <ul class="text-sm text-slate-300 space-y-1">
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-brand-400 mr-2 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            Won Best Student Award in Graduation for Academics and Curriculums
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-brand-400 mr-2 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            Developed strong technical foundation that supports digital marketing implementation
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-brand-400 mr-2 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            Combined technical knowledge with business acumen for digital strategy development
+          </li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Certifications & Continuous Learning -->
+    <article class="glass rounded-2xl p-6 education-card">
+      <h2 class="text-xl font-semibold mb-4">Certifications & Continuous Learning</h2>
+      
+      <div class="grid gap-6 md:grid-cols-2">
+        <!-- Digital Marketing Certifications -->
+        <div>
+          <h3 class="font-medium text-slate-200 mb-3 flex items-center">
+            <svg class="h-5 w-5 text-brand-400 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+            Digital Marketing Certifications
+          </h3>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-brand-400 mr-2 mt-0.5 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <span class="font-medium text-slate-200">SEO Certification</span>
+                <p class="text-sm text-slate-400">HubSpot Academy - Search Engine Optimization strategies and techniques</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-brand-400 mr-2 mt-0.5 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <span class="font-medium text-slate-200">The Fundamentals of Digital Marketing</span>
+                <p class="text-sm text-slate-400">Google Digital Garage - Comprehensive digital marketing foundation</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Additional Skills & Training -->
+        <div>
+          <h3 class="font-medium text-slate-200 mb-3 flex items-center">
+            <svg class="h-5 w-5 text-brand-400 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+            </svg>
+            Additional Training
+          </h3>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-amber-400 mr-2 mt-0.5 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <span class="font-medium text-slate-200">PowerPoint Presentation</span>
+                <p class="text-sm text-slate-400">Short-term course - Professional presentation development and delivery</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-amber-400 mr-2 mt-0.5 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <span class="font-medium text-slate-200">Ongoing Digital Marketing Education</span>
+                <p class="text-sm text-slate-400">Continuously updating skills in emerging digital marketing trends and tools</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- Volunteer Experience -->
+    <article class="glass rounded-2xl p-6 education-card">
+      <h2 class="text-xl font-semibold mb-4">Leadership & Volunteer Experience</h2>
+      
+      <div class="flex items-start">
+        <div class="rounded-xl bg-purple-500/15 p-3 ring-1 ring-purple-400/30 flex-shrink-0 mr-4">
+          <svg class="h-6 w-6 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-medium text-slate-200">Volunteer - Sponsorship & Media Team</h3>
+          <p class="text-brand-300">24th Annual International Conference at GJUS&T, Hisar</p>
+          <p class="text-sm text-slate-300 mt-2">Played a key role in securing sponsorships and managing media relations for a large-scale academic conference, developing skills in negotiation, partnership building, and event marketing.</p>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+  <footer class="mt-16 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 py-6">
+        <p class="text-sm text-slate-400">&copy; <span id="year"></span> Sweta Kaushik. All rights reserved.</p>
+        <div class="flex items-center gap-4 text-slate-300">
+          <a href="https://www.linkedin.com/in/swetakaushik03" class="hover:text-white">LinkedIn</a>
+          <a href="mailto:swetaksk2021@gmail.com" class="hover:text-white">Email</a>
+        </div>
+      </div>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  </footer>
+</body>
+</html>

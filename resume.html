@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#9333ea" />
+  <meta name="description" content="Professional resume of Sweta Kaushik - Digital Marketing Specialist" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sweta Kaushik — Resume" />
+  <meta property="og:description" content="MBA Marketing Student specializing in Digital Marketing, Social Media, SEO, and Content Creation" />
+  <meta property="og:image" content="assets/cover.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <title>Sweta Kaushik — Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['ui-sans-serif','system-ui','-apple-system','Segoe UI','Roboto','Inter','Noto Sans','Ubuntu','Cantarell','Helvetica Neue','Arial','sans-serif'] },
+          colors: { brand: { 50:'#faf5ff',100:'#f3e8ff',200:'#e9d5ff',300:'#d8b4fe',400:'#c084fc',500:'#a855f7',600:'#9333ea',700:'#7c3aed',800:'#6b21a8',900:'#581c87' } }
+        }
+      }
+    }
+  </script>
+  <style>
+    .bg-animate {
+      background: radial-gradient(1200px 800px at 10% 10%, rgba(168,85,247,0.18), transparent 60%),
+                  radial-gradient(900px 700px at 90% 20%, rgba(192,132,252,0.16), transparent 60%),
+                  radial-gradient(1000px 800px at 50% 120%, rgba(216,180,254,0.14), transparent 60%),
+                  linear-gradient(180deg, #0f172a 0%, #0f172a 100%);
+    }
+    .glass {
+      backdrop-filter: saturate(140%) blur(12px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.04));
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+    .resume-container {
+      transition: all 0.3s ease;
+    }
+    .resume-option {
+      transition: all 0.2s ease;
+    }
+    .resume-option:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-2px);
+    }
+    @media (max-width: 768px) {
+      .pdf-object {
+        height: 70vh;
+      }
+      .resume-actions {
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen text-slate-100 bg-animate">
+<header class="sticky top-0 z-50">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <nav class="glass mt-4 mb-6 rounded-2xl">
+      <div class="flex items-center justify-between px-4 py-3">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/favicon.svg" alt="Logo" class="h-7 w-7">
+          <span class="font-semibold tracking-tight">Sweta Kaushik</span>
+        </a>
+        <button class="inline-flex items-center justify-center rounded-xl px-3 py-2 ring-1 ring-white/15 hover:bg-white/5 md:hidden" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('hidden')">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <ul id="nav" class="hidden md:flex items-center gap-1">
+          <li><a href="index.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Home</a></li>
+          <li><a href="experience.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Experience</a></li>
+          <li><a href="education.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Education</a></li>
+          <li><a href="resume.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Resume</a></li>
+          <li><a href="contact.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  <header class="mt-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+    <div>
+      <h1 class="text-3xl font-bold tracking-tight">My Resume</h1>
+      <p class="mt-2 text-slate-300">MBA Marketing Student specializing in Digital Marketing, Social Media, SEO, and Content Creation</p>
+    </div>
+    <div class="resume-actions flex gap-3">
+      <a href="assets\My_Resume.pdf" download class="rounded-xl bg-brand-500 px-4 py-2 font-medium text-white hover:bg-brand-400 transition-colors flex items-center">
+        <svg class="h-5 w-5 mr-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+        </svg>
+        Download
+      </a>
+      <a href="contact.html" class="rounded-xl px-4 py-2 font-medium ring-1 ring-white/15 hover:bg-white/5 transition-colors flex items-center">
+        <svg class="h-5 w-5 mr-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+        Contact
+      </a>
+    </div>
+  </header>
+
+  <!-- Quick Stats -->
+  <section class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="glass rounded-2xl p-4 text-center">
+      <div class="text-2xl font-bold text-brand-300">20%</div>
+      <div class="text-sm text-slate-300 mt-1">LinkedIn Growth</div>
+    </div>
+    <div class="glass rounded-2xl p-4 text-center">
+      <div class="text-2xl font-bold text-brand-300">35%</div>
+      <div class="text-sm text-slate-300 mt-1">Engagement Boost</div>
+    </div>
+    <div class="glass rounded-2xl p-4 text-center">
+      <div class="text-2xl font-bold text-brand-300">30%</div>
+      <div class="text-sm text-slate-300 mt-1">Traffic Increase</div>
+    </div>
+    <div class="glass rounded-2xl p-4 text-center">
+      <div class="text-2xl font-bold text-brand-300">100+</div>
+      <div class="text-sm text-slate-300 mt-1">Weekly Outreach</div>
+    </div>
+  </section>
+
+  <!-- PDF Viewer with Mobile Optimization -->
+  <section class="mt-6 glass rounded-2xl p-4 resume-container">
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="font-semibold">Resume Preview</h2>
+      <div class="flex gap-2">
+        <button onclick="toggleFullScreen()" class="resume-option rounded-lg bg-white/5 px-3 py-1.5 text-xs text-slate-300 ring-1 ring-white/10 hover:bg-white/10">
+          <svg class="h-4 w-4 inline mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
+          </svg>
+          Fullscreen
+        </button>
+        <a href="assets\My_Resume.pdf" target="_blank" class="resume-option rounded-lg bg-white/5 px-3 py-1.5 text-xs text-slate-300 ring-1 ring-white/10 hover:bg-white/10">
+          <svg class="h-4 w-4 inline mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+          Open in New Tab
+        </a>
+      </div>
+    </div>
+    
+    <!-- PDF Display with mobile fallback -->
+    <div id="pdf-viewer">
+      <object data="assets\My_Resume.pdf#view=FitH" type="application/pdf" class="pdf-object w-full h-[70vh] rounded-xl" id="pdf-object">
+        <div class="p-6 text-center text-slate-300">
+          <svg class="h-12 w-12 mx-auto text-slate-400 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 极 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <p class="mb-3">Your browser has trouble displaying the PDF directly.</p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center mt-4">
+            <a href="assets\My_Resume.pdf" download class="rounded-xl bg-brand-500 px-4 py-2 font-medium text-white hover:bg-brand-400 transition-colors flex items-center justify-center">
+              <svg class="h-5 w-5 mr-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 极v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download
+            </a>
+            <a href="assets\My_Resume.pdf" target="_blank" class="rounded-xl px-4 py-2 font-medium text-slate-200 ring-1 ring-white/15 hover:bg-white/5 transition-colors flex items-center justify-center">
+              <svg class="h-5 w-5 mr-1.5" fill极"none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+              Open in New Tab
+            </a>
+          </div>
+        </div>
+      </object>
+    </div>
+
+    <!-- Mobile-specific message -->
+    <div id="mobile-message" class="hidden mt-4 p-4 bg-amber-500极15 text-amber-300 rounded-xl border border-amber-400/30">
+      <div class="flex items-start">
+        <svg class="h-5 w-5 mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 极 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v极a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd" />
+        </svg>
+        <p class="text-sm">For the best experience viewing the resume on mobile, we recommend downloading the PDF or opening it in a new tab.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Skills Section -->
+  <section class="mt-8">
+    <h2 class="text-xl font-bold tracking-tight mb-4">Key Skills</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="glass rounded-2xl p-5">
+        <h3 class="font-semibold text-brand-300 mb-3">Digital Marketing</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li class="flex justify-between">
+            <span>Social Media Marketing</span>
+            <span class="text-brand-300">Advanced</span>
+          </li>
+          <li class="flex justify-between">
+            <span>SEO & SEM</span>
+            <span class="text-brand-300">Advanced</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Content Creation</span>
+            <span class极text-brand-300">Advanced</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Email Marketing</span>
+            <span class="text-brand-300">Intermediate</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Meta & Google Ads</span>
+            <span class="text-brand-300">Intermediate</span>
+          </li>
+        </ul>
+      </div>
+      <div class="glass rounded-2xl p-5">
+        <h3 class="font-semibold text-brand-300 mb-3">Tools & Platforms</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li class="flex justify-between">
+            <span>SEMrush & Ahrefs</span>
+            <span class="text-brand-300">Advanced</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Canva & Photoshop</span>
+            <span class="text-brand-300">Advanced</span>
+          </li>
+          <li class="flex justify-between">
+            <span>WordPress & Elementor</span>
+            <span class="text-brand-300">Advanced</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Meta Business Suite</span>
+            <span class="text-brand-300">Advanced</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Google Analytics</span>
+            <span class="text-brand-300">Intermediate</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Summary -->
+  <section class="mt-8 glass rounded-2xl p-6">
+    <h2 class="text-xl font-bold tracking-tight mb-4">Professional Summary</h2>
+    <p class="text-slate-300 leading-relaxed">
+      Highly motivated MBA Marketing student with a strong foundation in technology and business, combining academic excellence 
+      with hands-on experience in digital marketing and social media management. Proven ability to plan and execute campaigns 
+      that increase engagement, improve SEO rankings, and enhance brand visibility. Strong communicator with a growth-oriented 
+      mindset and a track record of delivering measurable results in fast-paced, dynamic environments.
+    </p>
+  </section>
+</main>
+  <footer class="mt-16 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 py-6">
+        <p class="text-sm text-slate-400">&copy; <span id="year"></span> Sweta Kaushik. All rights reserved.</p>
+        <div class="flex items-center gap-4 text-slate-300">
+          <a href="https://www.linkedin.com/in/swetakaushik03" class="hover:text-brand-300">LinkedIn</a>
+          <a href="mailto:swetaksk2021@gmail.com" class="hover:text-brand-300">Email</a>
+        </div>
+      </div>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Check if mobile device
+      const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+      const mobileMessage = document.getElementById('mobile-message');
+      const pdfObject = document.getElementById('pdf-object');
+      
+      if (isMobile) {
+        mobileMessage.classList.remove('hidden');
+        
+        // Add a more prominent message for mobile users
+        const mobileAlert = document.createElement('div');
+        mobileAlert.className = 'mt-4 p-4 bg-brand-500/15 text-brand-300 rounded-xl border border-brand-400/30';
+        mobileAlert.innerHTML = `
+          <div class="flex items-start">
+            <svg class="h-5 w-5 mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M18 10a8 8 极 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9极" clip-rule="evenodd" />
+            </svg>
+            <p class="text-sm">Mobile users: For the best experience, download the PDF or open it in a new tab using the buttons above.</p>
+          </div>
+        `;
+        
+        pdfObject.parentNode.insertBefore(mobileAlert, pdfObject);
+      }
+      
+      // Check if PDF failed to load
+      setTimeout(function() {
+        const pdfDoc = pdfObject.contentDocument;
+        if (!pdfDoc || pdfDoc.body.childElementCount === 0) {
+          mobileMessage.classList.remove('hidden');
+        }
+      }, 2000);
+    });
+    
+    function toggleFullScreen() {
+      const pdfElement = document.getElementById('pdf-object');
+      
+      if (!document.fullscreenElement) {
+        if (pdfElement.requestFullscreen) {
+          pdfElement.requestFullscreen();
+        } else if (pdfElement.webkitRequestFullscreen) {
+          pdfElement.webkitRequestFullscreen();
+        } else if (pdfElement.msRequestFullscreen) {
+          pdfElement.msRequestFullscreen();
+        }
+      } else {
+        if (document.exitFullscreen) {
+          document.exitFullscreen();
+        } else if (document.webkitExitFullscreen) {
+          document.webkitExitFullscreen();
+        } else if (document.msExitFullscreen) {
+          document.msExitFullscreen();
+        }
+      }
+    }
+  </script>
+</body>
+</html>

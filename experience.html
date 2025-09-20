@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#9333ea" />
+  <meta name="description" content="Digital Marketing Experience - Sweta Kaushik" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sweta Kaushik — Digital Marketing Experience" />
+  <meta property="og:description" content="MBA Marketing Student specializing in Digital Marketing, Social Media, SEO, and Content Creation" />
+  <meta property="og:image" content="assets/cover.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <title>Sweta Kaushik — Digital Marketing Experience</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['ui-sans-serif','system-ui','-apple-system','Segoe UI','Roboto','Inter','Noto Sans','Ubuntu','Cantarell','Helvetica Neue','Arial','sans-serif'] },
+          colors: { brand: { 50:'#faf5ff',100:'#f3e8ff',200:'#e9d5ff',300:'#d8b4fe',400:'#c084fc',500:'#a855f7',600:'#9333ea',700:'#7c3aed',800:'#6b21a8',900:'#581c87' } }
+        }
+      }
+    }
+  </script>
+  <style>
+    .bg-animate {
+      background: radial-gradient(1200px 800px at 10% 10%, rgba(168,85,247,0.18), transparent 60%),
+                  radial-gradient(900px 700px at 90% 20%, rgba(192,132,252,0.16), transparent 60%),
+                  radial-gradient(1000px 800px at 50% 120%, rgba(216,180,254,0.14), transparent 60%),
+                  linear-gradient(180deg, #0f172a 0%, #0f172a 100%);
+    }
+    .glass {
+      backdrop-filter: saturate(140%) blur(12px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.04));
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+    .prose-invert a { text-decoration: underline; }
+    .achievement-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .achievement-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px -5px rgba(147, 51, 234, 0.15);
+    }
+  </style>
+</head>
+<body class="min-h-screen text-slate-100 bg-animate">
+<header class="sticky top-0 z-50">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <nav class="glass mt-4 mb-6 rounded-2xl">
+      <div class="flex items-center justify-between px-4 py-3">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/favicon.svg" alt="Logo" class="h-7 w-7">
+          <span class="font-semibold tracking-tight">Sweta Kaushik</span>
+        </a>
+        <button class="inline-flex items-center justify-center rounded-xl px-3 py-2 ring-1 ring-white/15 hover:bg-white/5 md:hidden" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('hidden')">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <ul id="nav" class="hidden md:flex items-center gap-1">
+          <li><a href="index.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Home</a></li>
+          <li><a href="experience.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Experience</a></li>
+          <li><a href="education.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Education</a></li>
+          <li><a href="/resume.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Resume</a></li>
+          <li><a href="contact.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  <header class="mt-4 flex items-end justify-between">
+    <div>
+      <h1 class="text-3xl font-bold tracking-tight">Digital Marketing Experience</h1>
+      <p class="mt-2 text-slate-300">Proven track record in social media marketing, SEO, content creation, and lead generation</p>
+    </div>
+    <a href="/resume.html" class="hidden sm:inline-flex rounded-xl px-4 py-2 ring-1 ring-white/15 hover:bg-white/5">Download Resume (PDF)</a>
+  </header>
+
+  <section class="mt-8 space-y-8">
+    <!-- London Market Exhibitions -->
+    <article class="glass rounded-2xl p-6 achievement-card">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-semibold">Business Development (Sales)</h2>
+          <p class="text-brand-300 font-medium">London Market Exhibitions, New Delhi</p>
+        </div>
+        <span class="text-sm text-slate-400 mt-1 sm:mt-0">Jun 2025 — Aug 2025</span>
+      </div>
+      
+      <div class="mt-4 grid gap-6 md:grid-cols-2">
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-purple-500/15 p-2 ring-1 ring-purple-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Lead Generation</h3>
+              <p class="mt-1 text-sm text-slate-300">Conducted 100+ cold calls and follow-ups weekly to generate leads and expand the client base. Developed effective communication strategies to engage prospects and convert them into clients.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-pink-500/15 p-2 ring-1 ring-pink-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Client Relationship Management</h3>
+              <p class="mt-1 text-sm text-slate-300">Assisted in coordinating 3+ events and managed 20+ on-site client interactions, strengthening brand outreach and customer relationships through personalized engagement.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-blue-500/15 p-2 ring-1 ring-blue-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Partnership Development</h3>
+              <p class="mt-1 text-sm text-slate-300">Supported business growth by identifying 10+ potential partnerships and engaging prospects through strategic outreach and relationship-building initiatives.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-6 flex flex-wrap gap-2 text-xs">
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Lead Generation</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Cold Calling</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Client Relations</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Event Management</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Partnership Development</span>
+      </div>
+    </article>
+
+    <!-- Fusion Weave India -->
+    <article class="glass rounded-2xl p-6 achievement-card">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-semibold">Digital Marketing Internship</h2>
+          <p class="text-brand-300 font-medium">Fusion Weave India</p>
+        </div>
+        <span class="text-sm text-slate-400 mt-1 sm:mt-0">Mar 2025 — May 2025</span>
+      </div>
+      
+      <div class="mt-4 grid gap-6 md:grid-cols-2">
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-green-500/15 p-2 ring-1 ring-green-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Social Media Management</h3>
+              <p class="mt-1 text-sm text-slate-300">Handled Facebook, Meesho, and Instagram social media accounts to maintain consistent brand presence and drive audience engagement through strategic content planning.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-yellow-500/15 p-2 ring-1 ring-yellow-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Content Creation</h3>
+              <p class="mt-1 text-sm text-slate-300">Created compelling visual content including graphics, images, and videos to support marketing campaigns and enhance audience interaction across multiple platforms.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-red-500/15 p-2 ring-1 ring-red-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Content Scheduling</h3>
+              <p class="mt-1 text-sm text-slate-300">Scheduled and managed posts using Meta Business Suite to ensure consistent and timely content delivery, optimizing posting times for maximum engagement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-6 flex flex-wrap gap-2 text-xs">
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Social Media Management</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Content Creation</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Meta Business Suite</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Visual Design</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Audience Engagement</span>
+      </div>
+    </article>
+
+    <!-- Jurists' Junction -->
+    <article class="glass rounded-2xl p-6 achievement-card">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-semibold">Social Media Marketing</h2>
+          <p class="text-brand-300 font-medium">Jurists' Junction</p>
+        </div>
+        <span class="text-sm text-slate-400 mt-1 sm:mt-0">Jan 2025 — Mar 2025</span>
+      </div>
+      
+      <div class="mt-4 grid gap-6 md:grid-cols-2">
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-indigo-500/15 p-2 ring-1 ring-indigo-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">LinkedIn Growth Strategy</h3>
+              <p class="mt-1 text-sm text-slate-300">Increased LinkedIn followers by 20% and boosted engagement by 35% through consistent posting of legal news and updates tailored to the professional audience.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-teal-500/15 p-2 ring-1 ring-teal-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Content Research & Creation</h3>
+              <p class="mt-1 text-sm text-slate-300">Researched trending legal topics and created 15+ weekly content pieces, enhancing audience reach and brand visibility through relevant and timely content.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-cyan-500/15 p-2 ring-1 ring-cyan-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Professional Networking</h3>
+              <p class="mt-1 text-sm text-slate-300">Built 30+ new professional connections and improved weekly post reach by 25% through targeted networking strategies and engagement with industry professionals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-6 flex flex-wrap gap-2 text-xs">
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">LinkedIn Marketing</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Content Strategy</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Audience Growth</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Professional Networking</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Engagement Analytics</span>
+      </div>
+    </article>
+
+    <!-- Rupex Digital -->
+    <article class="glass rounded-2xl p-6 achievement-card">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-semibold">Digital Marketing</h2>
+          <p class="text-brand-300 font-medium">Rupex Digital</p>
+        </div>
+        <span class="text-sm text-slate-400 mt-1 sm:mt-0">Jan 2024 — Jun 2024</span>
+      </div>
+      
+      <div class="mt-4 grid gap-6 md:grid-cols-2">
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-amber-500/15 p-2 ring-1 ring-amber-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Social Media Management</h3>
+              <p class="mt-1 text-sm text-slate-300">Managed social media handles by creating and scheduling engaging posts that increased brand visibility and audience interaction across platforms.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-emerald-500/15 p-2 ring-1 ring-emerald-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Website Optimization</h3>
+              <p class="mt-1 text-sm text-slate-300">Optimized website using Elementor, improving page load speed by 20% and enhancing on-page SEO performance for better search engine rankings.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="rounded-xl bg-blue-500/15 p-2 ring-1 ring-blue-400/30 flex-shrink-0">
+              <svg class="h-5 w-5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-medium">Content & Advertising</h3>
+              <p class="mt-1 text-sm text-slate-300">Created content for social media, managed ₹5,000+ monthly Facebook Ads, and wrote 8+ SEO-friendly blogs, increasing organic traffic by 30% through strategic content marketing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-6 flex flex-wrap gap-2 text-xs">
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">SEO Optimization</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Facebook Ads</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Content Writing</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Elementor</span>
+        <span class="rounded-lg bg-white/5 px-3 py-1 ring-1 ring-white/10">Traffic Growth</span>
+      </div>
+    </article>
+  </section>
+
+  <!-- Key Achievements Section -->
+  <section class="mt-12">
+    <h2 class="text-2xl font-bold tracking-tight mb-6">Key Achievements</h2>
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+      <div class="glass rounded-2xl p-5 text-center">
+        <div class="text-3xl font-bold text-brand-300">20%</div>
+        <p class="mt-2 text-sm text-slate-300">LinkedIn follower growth through strategic content</p>
+      </div>
+      <div class="glass rounded-2xl p-5 text-center">
+        <div class="text-3xl font-bold text-brand-300">35%</div>
+        <p class="mt-2 text-sm text-slate-300">Engagement boost on social media platforms</p>
+      </div>
+      <div class="glass rounded-2xl p-5 text-center">
+        <div class="text-3xl font-bold text-brand-300">30%</div>
+        <p class="mt-2 text-sm text-slate-300">Organic traffic increase through SEO optimization</p>
+      </div>
+      <div class="glass rounded-2xl p-5 text-center">
+        <div class="text-3xl font-bold text-brand-300">100+</div>
+        <p class="mt-2 text-sm text-slate-300">Weekly cold calls for lead generation</p>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer class="mt-16 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 py-6">
+        <p class="text-sm text-slate-400">&copy; <span id="year"></span> Sweta Kaushik. All rights reserved.</p>
+        <div class="flex items-center gap-4 text-slate-300">
+          <a href="https://www.linkedin.com/in/swetakaushik03" class="hover:text-white">LinkedIn</a>
+          <a href="mailto:swetaksk2021@gmail.com" class="hover:text-white">Email</a>
+        </div>
+      </div>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  </footer>
+</body>
+</html>
