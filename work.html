@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweta - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['ui-sans-serif','system-ui','-apple-system','Segoe UI','Roboto','Inter','Noto Sans','Ubuntu','Cantarell','Helvetica Neue','Arial','sans-serif'] },
+                    colors: { brand: { 50:'#faf5ff',100:'#f3e8ff',200:'#e9d5ff',300:'#d8b4fe',400:'#c084fc',500:'#a855f7',600:'#9333ea',700:'#7c3aed',800:'#6b21a8',900:'#581c87' } }
+                }
+            }
+        }
+    </script>
+    <style>
+        .bg-animate {
+            background: radial-gradient(1200px 800px at 10% 10%, rgba(168,85,247,0.18), transparent 60%),
+                        radial-gradient(900px 700px at 90% 20%, rgba(192,132,252,0.16), transparent 60%),
+                        radial-gradient(1000px 800px at 50% 120%, rgba(216,180,254,0.14), transparent 60%),
+                        linear-gradient(180deg, #0f172a 0%, #0f172a 100%);
+        }
+        .glass {
+            backdrop-filter: saturate(140%) blur(12px);
+            background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.04));
+            border: 1px solid rgba(255,255,255,0.10);
+        }
+        .folder {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .folder:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(147, 51, 234, 0.25);
+        }
+        .folder-content {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .folder-content.active {
+            display: block;
+            opacity: 1;
+        }
+        .back-button {
+            transition: all 0.3s ease;
+        }
+        .back-button:hover {
+            transform: translateX(-5px);
+        }
+        .gallery-item {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+    </style>
+    <!-- https://drive.google.com/drive/folders/1XyQryDH6-nKRjdXWu6jqSlegGmk48dqs?usp=sharing -->
+</head>
+<body class="min-h-screen text-slate-100 bg-animate">
+     <!-- Header / Nav -->
+  <header class="sticky top-0 z-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <nav class="glass mt-4 mb-6 rounded-2xl">
+        <div class="flex items-center justify-between px-4 py-3">
+          <a href="index.html" class="flex items-center gap-3">
+            <img src="assets/favicon.svg" alt="Logo" class="h-7 w-7">
+            <span class="font-semibold tracking-tight">Sweta</span>
+          </a>
+          <button class="inline-flex items-center justify-center rounded-xl px-3 py-2 ring-1 ring-white/15 hover:bg-white/5 md:hidden" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('hidden')">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <ul id="nav" class="hidden md:flex items-center gap-1">
+            <li><a href="index.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Home</a></li>
+            <li><a href="experience.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Experience</a></li>
+            <li><a href="education.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Education</a></li>
+            <li><a href="work.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Work</a></li>
+            <li><a href="/resume.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Resume</a></li>
+            <li><a href="contact.html" class="block rounded-xl px-4 py-2 hover:bg-white/5">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+    <main class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <header class="mt-4">
+            <h1 class="text-3xl font-bold tracking-tight">Work</h1>
+            <p class="mt-2 text-slate-300">Explore my digital marketing creations, SEO projects, and strategic campaigns</p>
+        </header>
+
+        <!-- Main Folders Section -->
+        <section id="main-folders" class="mt-8 grid gap-6 md:grid-cols-3">
+            <!-- Creative Hub Folder -->
+            <div class="folder glass rounded-2xl p-6 text-center" data-folder="creative-hub">
+                <div class="rounded-2xl bg-purple-500/15 p-4 mx-auto w-20 h-20 flex items-center justify-center mb-4">
+                    <svg class="h-10 w-10 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <h2 class="text-xl font-semibold mb-2">Creative Hub</h2>
+                <p class="text-sm text-slate-300">Visual content, social media graphics, and engaging reels</p>
+                <div class="mt-4 text-xs text-brand-300 flex items-center justify-center">
+                    <span>View Content</span>
+                    <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- SEO Lab Folder -->
+            <div class="folder glass rounded-2xl p-6 text-center" data-folder="seo-lab">
+                <div class="rounded-2xl bg-blue-500/15 p-4 mx-auto w-20 h-20 flex items-center justify-center mb-4">
+                    <svg class="h-10 w-10 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                    </svg>
+                </div>
+                <h2 class="text-xl font-semibold mb-2">SEO Lab</h2>
+                <p class="text-sm text-slate-300">SEO strategies, blog content, and website optimization projects</p>
+                <div class="mt-4 text-xs text-brand-300 flex items-center justify-center">
+                    <span>View Projects</span>
+                    <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Strategy Vault Folder -->
+            <div class="folder glass rounded-2xl p-6 text-center" data-folder="strategy-vault">
+                <div class="rounded-2xl bg-amber-500/15 p-4 mx-auto w-20 h-20 flex items-center justify-center mb-4">
+                    <svg class="h-10 w-10 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 极 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                    </svg>
+                </div>
+                <h2 class="text-xl font-semibold mb-2">Strategy Vault</h2>
+                <p class="text-sm text-slate-300">Campaign strategies, market analysis, and performance reports</p>
+                <div class="mt-4 text-xs text-brand-300 flex items-center justify-center">
+                    <span>View Strategies</span>
+                    <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap极"round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Folder Contents (Initially Hidden) -->
+        
+        <!-- Creative Hub Content -->
+        <section id="creative-hub-content" class="folder-content mt-8">
+            <div class="flex items-center mb-6">
+                <button class="back-button flex items-center text-brand-300 mr-4" onclick="hideAllFolders()">
+                    <svg class="h-5 w-5 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                    </svg>
+                    Back
+                </button>
+                <h2 class="text-2xl font-bold">Creative Hub</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <a href="https://drive.google.com/drive/folders/1XyQryDH6-nKRjdXWu6jqSlegGmk48dqs?usp=sharing" target="_blank">
+                        <div class="h-48 bg-gradient-to-br from-purple-500/20 to-pink-500/20 flex items-center justify-center">
+                            <svg class="h-16 w-16 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold">Social Media Reels</h3>
+                            <p class="text-sm text-slate-300 mt-1">Engaging video content for brand awareness</p>
+                        </div>
+                    </a>
+                </div>
+
+                
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <a href="https://drive.google.com/drive/folders/1iF-9h6Tu8YIbWcysRW4Iy9aFMyt5RuCl?usp=sharing" target="_blank">
+                        <div class="h-48 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 flex items-center justify-center">
+                            <svg class="h-16 w-16 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2极12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold">Brand Graphics</h3>
+                            <p class="text-sm text-slate-300 mt-1">Visual content for social media campaigns</p>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <a href="https://drive.google.com/drive/folders/1QJPnjk8DYoc3DiD72XGKeH-gGPUL6TX5?usp=sharing" target="_blank">
+                    <div class="h-48 bg-gradient-to-br from-green-500/20 to-emerald-500/20 flex items-center justify-center">
+                        <svg class="h-16 w-16 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Marketing Collaterals</h3>
+                        <p class="text-sm text-slate-300 mt-1">Brochures, flyers, and promotional materials</p>
+                    </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO Lab Content -->
+        <section id="seo-lab-content" class="folder-content mt-8">
+            <div class="flex items-center mb-6">
+                <button class="back-button flex items-center text-brand-300 mr-4" onclick="hideAllFolders()">
+                    <svg class="h-5 w-5 mr-1" fill="none" viewBox="极 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                    </svg>
+                    Back
+                </button>
+                <h2 class="text-2xl font-bold">SEO Lab</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-500/20 to-indigo-500/20 flex items-center justify-center">
+                        <svg class="h-16 w-16 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Website Optimization</h3>
+                        <p class="text-sm text-slate-300 mt-1">Improved page load speed by 20%</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-amber-500/20 to-orange-500/20 flex items-center justify-center">
+                        <svg class="h-16 w-16 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">SEO Blog Content</h3>
+                        <p class="text-sm text-slate-300 mt-1">8+ SEO-friendly blogs increasing traffic by 30%</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-red-500/20 to-pink-500/20 flex items-center justify-center">
+                        <svg class="h-16 w-16 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2极2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Keyword Analysis</h3>
+                        <p class="text-sm text-slate-300 mt-1">Comprehensive keyword research and strategy</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategy Vault Content -->
+        <section id="strategy-vault-content" class="folder-content mt-8">
+            <div class="flex items-center mb-6">
+                <button class="back-button flex items-center text-brand-300 mr-4" onclick="hideAllFolders()">
+                    <svg class="h-5 w-5 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m极 0l7-7m-7 7h18" />
+                    </svg>
+                    Back
+                </button>
+                <h2 class="text-2xl font-bold">Strategy Vault</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-cyan-500/20 to-teal-500/20 flex items-center justify-center">
+                        <svg class="h-16 w-16 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Campaign Plans</h3>
+                        <p class="text-sm text-slate-300 mt-1">Comprehensive digital marketing campaign strategies</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-violet-500/20 to-purple-500/20 flex items-center justify-center">
+                        <svg class="h-16 w-16 text-violet-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Performance Reports</h3>
+                        <p class="text-sm text-slate-300 mt-1">Analytics and ROI measurement for campaigns</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item glass rounded-2xl overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-rose-500/20 to-pink-500/20 flex items-center justify-center">
+                        <svg class="h-16 w-16 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Market Analysis</h3>
+                        <p class="text-sm text-slate-300 mt-1">Competitor research and market positioning</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-16 border-t border-white/10">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 py-6">
+                <p class="text-sm text-slate-400">&copy; <span id="year"></span> Sweta. All rights reserved.</p>
+                <div class="flex items-center gap-4 text-slate-300">
+                    <a href="https://www.linkedin.com/in/swetakaushik03" class="hover:text-brand-300">LinkedIn</a>
+                    <a href="mailto:swetaksk2021@gmail.com" class="hover:text-brand-300">Email</a>
+                </div>
+            </div>
+        </div>
+        <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+    </footer>
+
+    <script>
+        // Function to show a specific folder content
+        function showFolder(folderId) {
+            // Hide all folder contents
+            document.querySelectorAll('.folder-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Hide main folders
+            document.getElementById('main-folders').style.display = 'none';
+            
+            // Show the selected folder content
+            document.getElementById(folderId + '-content').classList.add('active');
+        }
+        
+        // Function to hide all folder contents and show main folders
+        function hideAllFolders() {
+            // Hide all folder contents
+            document.querySelectorAll('.folder-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Show main folders
+            document.getElementById('main-folders').style.display = 'grid';
+        }
+        
+        // Add click event listeners to all folders
+        document.querySelectorAll('.folder').forEach(folder => {
+            folder.addEventListener('click', function() {
+                const folderId = this.getAttribute('data-folder');
+                showFolder(folderId);
+            });
+        });
+    </script>
+</body>
+</html>
